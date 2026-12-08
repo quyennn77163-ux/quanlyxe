@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Đội Xe & Lơ Xe",
+  "description": "Hệ thống tính tổng số lượng bao, quản lý số KM tài xế và tự động phân bổ lịch lơ xe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

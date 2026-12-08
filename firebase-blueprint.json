@@ -1,0 +1,32 @@
+{
+  "$schema": "https://raw.githubusercontent.com/firebase/firebase-tools/master/schema/firestore-blueprint.json",
+  "entities": {
+    "AppData": {
+      "collection": "appData",
+      "fields": {
+        "data": {
+          "type": "any",
+          "description": "Document holding arrays of data: customers, trips, archivedTrips, helpers, settings, auditLogs, distanceAuditLogs, vehicles, maintenanceRecords, drivers, dailyInspections, externalCarriers"
+        }
+      }
+    },
+    "EmailNotification": {
+      "collection": "emailNotifications",
+      "fields": {
+        "to": { "type": "array", "description": "Array of recipient email addresses" },
+        "subject": { "type": "string", "description": "Email subject" },
+        "htmlContent": { "type": "string", "description": "HTML body of the alert email" },
+        "alertType": { "type": "string", "description": "Type of alert: maintenance_urgent, km_exceeded, combined" },
+        "status": { "type": "string", "description": "Delivery status: sent, pending, failed" },
+        "sentAt": { "type": "string", "description": "ISO timestamp of email dispatch" }
+      }
+    },
+    "Mail": {
+      "collection": "mail",
+      "fields": {
+        "to": { "type": "array", "description": "Recipient emails for Firebase Trigger Email Extension" },
+        "message": { "type": "object", "description": "Message object with subject, html, text" }
+      }
+    }
+  }
+}

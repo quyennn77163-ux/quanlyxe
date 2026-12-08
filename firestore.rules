@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /appData/{document=**} {
+      allow read, write: if true;
+    }
+    match /emailNotifications/{document=**} {
+      allow read, write: if true;
+    }
+    match /mail/{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
